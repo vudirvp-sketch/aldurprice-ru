@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "https://poe2db.tw/ru/Runeshape_Combinations",
-  "fetched_at": "2026-07-10T02:39:52.086221+00:00",
-  "count": 153,
+  "fetched_at": "2026-12-14T18:55:34.004472+00:00",
+  "count": 156,
   "combinations": [
     {
       "en": "Adaptive Alloy",
@@ -89,6 +89,12 @@
       "tier": "ancient"
     },
     {
+      "en": "Ancient Rune of Blades",
+      "ru": "Древняя руна клинков",
+      "href": "Ancient_Rune_of_Blades",
+      "tier": "ancient"
+    },
+    {
       "en": "Ancient Rune of Control",
       "ru": "Древняя руна правления",
       "href": "Ancient_Rune_of_Control",
@@ -116,6 +122,18 @@
       "en": "Ancient Rune of Dueling",
       "ru": "Древняя руна поединка",
       "href": "Ancient_Rune_of_Dueling",
+      "tier": "ancient"
+    },
+    {
+      "en": "Ancient Rune of Extraction",
+      "ru": "Древняя руна извлечения",
+      "href": "Ancient_Rune_of_Extraction",
+      "tier": "ancient"
+    },
+    {
+      "en": "Ancient Rune of Mechanism",
+      "ru": "Древняя руна механизма",
+      "href": "Ancient_Rune_of_Mechanism",
       "tier": "ancient"
     },
     {
@@ -515,12 +533,6 @@
       "tier": "basic"
     },
     {
-      "en": "Rune of Acrobatics",
-      "ru": "Руна акробатики",
-      "href": "Rune_of_Acrobatics",
-      "tier": "basic"
-    },
-    {
       "en": "Rune of Confrontation",
       "ru": "Руна противоборства",
       "href": "Rune_of_Confrontation",
@@ -542,6 +554,12 @@
       "en": "Rune of Foundations",
       "ru": "Руна основ",
       "href": "Rune_of_Foundations",
+      "tier": "basic"
+    },
+    {
+      "en": "Rune of Liberation",
+      "ru": "Руна освобождения",
+      "href": "Rune_of_Liberation",
       "tier": "basic"
     },
     {
